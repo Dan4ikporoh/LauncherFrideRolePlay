@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FRIDE RolePlay Launcher</title>
+    <link rel="stylesheet" href="launcher.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@700&family=Montserrat:wght@400;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.1/css/all.min.css">
+</head>
+<body>
+
+    <div class="launcher-container">
+        <!-- Верхняя панель -->
+        <div class="top-panel">
+            <h1 class="logo">FRIDE <span>ROLEPLAY</span></h1>
+            <button id="settings-btn" class="icon-button"><i class="fas fa-cog"></i></button>
+        </div>
+
+        <!-- Правая панель с новостями -->
+        <div class="right-panel">
+            <div class="news-block">
+                <h3>ГЛОБАЛЬНОЕ ОБНОВЛЕНИЕ</h3>
+                <p>Добавлены новые эксклюзивные автомобили, работы для мафий и уникальная система тюнинга. Подробнее на форуме!</p>
+                <a href="#">Читать далее...</a>
+            </div>
+            <div class="news-block">
+                <h3>НАШ САЙТ</h3>
+                <p>Не забудьте посетить наш официальный сайт, чтобы быть в курсе всех событий и акций проекта.</p>
+                <a href="https://friderolaplayccrmp.netlify.app/" target="_blank">Перейти на сайт</a>
+            </div>
+        </div>
+
+        <!-- Нижняя панель управления -->
+        <div class="bottom-panel">
+            <input type="text" id="nickname-input" placeholder="Введите Имя_Фамилия">
+            <select id="server-select">
+                <option value="" disabled selected>— ВЫБЕРИТЕ СЕРВЕР —</option>
+                <option value="1">FRIDE | Central Server</option>
+                <option value="2">FRIDE | Southern Server</option>
+                <option value="3">FRIDE | Ural Server</option>
+            </select>
+            <button id="play-button" disabled>ИГРАТЬ</button>
+        </div>
+    </div>
+
+    <!-- Модальное окно настроек -->
+    <div id="settings-modal" class="modal-overlay">
+        <div class="modal-content">
+            <h2>НАСТРОЙКИ</h2>
+            <div class="setting-item">
+                <span>Улучшенная графика</span>
+                <label class="switch">
+                    <input type="checkbox" checked>
+                    <span class="slider"></span>
+                </label>
+            </div>
+            <div class="setting-item">
+                <button id="verify-files-btn">Проверить целостность файлов</button>
+            </div>
+            <div id="verify-progress-container" class="progress-container">
+                <p id="verify-status">Проверка файлов...</p>
+                <div class="progress-bar-background">
+                    <div id="verify-progress-bar" class="progress-bar"></div>
+                </div>
+            </div>
+            <button id="close-modal-btn" class="close-button">Закрыть</button>
+        </div>
+    </div>
+
+    <script src="launcher.js"></script>
+</body>
+</html>
